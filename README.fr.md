@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Configuration-Integree-2`
 
 Deuxième exemple de configuration intégrée dans une application GSEVS.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 

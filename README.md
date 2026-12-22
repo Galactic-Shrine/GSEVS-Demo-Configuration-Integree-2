@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Configuration-Integree-2`
 
 Second example of integrated configuration in a GSEVS application.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 
